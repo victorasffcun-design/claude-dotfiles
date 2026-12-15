@@ -1,0 +1,73 @@
+{
+  "version": 2,
+  "plugins": {
+    "frontend-design@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\CJAconsultoria\\.claude\\plugins\\cache\\claude-plugins-official\\frontend-design\\1.1.1",
+        "version": "1.1.1",
+        "installedAt": "2026-09-16T00:59:58.654Z",
+        "lastUpdated": "2026-10-28T16:24:53.449Z",
+        "gitCommitSha": "f8c5e7a1dcb71b10cb74586224b5401f3de5db28"
+      }
+    ],
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\CJAconsultoria\\.claude\\plugins\\cache\\claude-plugins-official\\superpowers\\7.0.2",
+        "version": "7.0.2",
+        "installedAt": "2026-09-16T01:00:09.186Z",
+        "lastUpdated": "2026-11-13T20:05:34.487Z",
+        "gitCommitSha": "22f0b463e7a5e579904dd6211a520321035526f7"
+      }
+    ],
+    "code-review@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\CJAconsultoria\\.claude\\plugins\\cache\\claude-plugins-official\\code-review\\1.0.1",
+        "version": "1.0.1",
+        "installedAt": "2026-09-16T01:00:23.127Z",
+        "lastUpdated": "2026-10-28T16:24:53.456Z",
+        "gitCommitSha": "f8c5e7a1dcb71b10cb74586224b5401f3de5db28"
+      }
+    ],
+    "supabase@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\CJAconsultoria\\.claude\\plugins\\cache\\claude-plugins-official\\supabase\\0.1.16",
+        "version": "0.1.16",
+        "installedAt": "2026-09-16T01:00:59.410Z",
+        "lastUpdated": "2026-10-22T01:55:10.133Z",
+        "gitCommitSha": "2c6d02d4565babe784103ee4d446a93ae9b24151"
+      }
+    ],
+    "serena@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\CJAconsultoria\\.claude\\plugins\\cache\\claude-plugins-official\\serena\\2495147df4e7",
+        "version": "2495147df4e7",
+        "installedAt": "2026-09-16T01:01:13.101Z",
+        "lastUpdated": "2026-12-15T23:51:52.845Z",
+        "gitCommitSha": "2495147df4e7000000000f3dec2db4808d59923c",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./external_plugins/serena"
+        }
+      }
+    ],
+    "impeccable@impeccable": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\CJAconsultoria\\.claude\\plugins\\cache\\impeccable\\impeccable\\4.3.1",
+        "version": "4.3.1",
+        "installedAt": "2026-09-23T19:08:46.668Z",
+        "lastUpdated": "2026-09-23T19:08:46.668Z",
+        "gitCommitSha": "e0881d2de397d5e9761d7b35ff5017d8f5ebf69b",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./plugin"
+        }
+      }
+    ]
+  }
+}
